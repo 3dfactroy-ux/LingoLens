@@ -1,0 +1,2 @@
+# LingoLens
+Screen translate app
